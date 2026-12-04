@@ -2,7 +2,7 @@ package main
 
 import (
 	"fmt"
-	"github.com/mshafiee/swephgo"
+	"github.com/astrology-labs/swephgo"
 )
 
 func main() {

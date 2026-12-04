@@ -20,7 +20,7 @@ $ cp libswe.so /usr/local/lib/
 ```
 3. Get the library with the following command:
 ```shell
-$ go get github.com/mshafiee/swephgo
+$ go get github.com/astrology-labs/swephgo
 ```
 
 # Usage
@@ -32,7 +32,7 @@ package main
 
 import (
 	"fmt"
-	"github.com/mshafiee/swephgo"
+	"github.com/astrology-labs/swephgo"
 )
 
 func main() {
